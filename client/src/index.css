@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  @apply font-body bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.18), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(14, 116, 144, 0.2), transparent 40%),
+    radial-gradient(circle at 50% 80%, rgba(234, 88, 12, 0.12), transparent 45%);
+}
+
+.card-glass {
+  @apply bg-white/70 dark:bg-slate-900/60 border border-white/40 dark:border-slate-800 backdrop-blur;
+}
+
+.input-base {
+  @apply w-full rounded-lg border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/80 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-semibold transition;
+}
+
+.btn-primary {
+  @apply btn bg-brand-600 text-white hover:bg-brand-700;
+}
+
+.btn-secondary {
+  @apply btn bg-slate-900 text-white hover:bg-slate-800 dark:bg-slate-100 dark:text-slate-900;
+}
+
+.btn-ghost {
+  @apply btn bg-transparent text-slate-700 hover:bg-slate-200 dark:text-slate-200 dark:hover:bg-slate-800;
+}
+
+.section-title {
+  @apply font-display text-lg font-semibold;
+}
+
+.skeleton {
+  @apply animate-pulse rounded-lg bg-slate-200/70 dark:bg-slate-800;
+}
